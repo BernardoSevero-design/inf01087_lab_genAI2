@@ -5,7 +5,7 @@
 **Ferramenta usada: Gemini AI**
 **Data: 01/12/2026**
 **Versão paga**
-**Link da conversa:** https://share.gemini.google/k0UQVuzimbtO
+**Link da conversa:** [https://share.gemini.google/k0UQVuzimbtO](https://share.gemini.google/tundLTvwc0ey)
 
 ## Parte 2:
 **Diferenças entre a resposta para o prompt mais simples e a resposta para o prompt mais especifico:** Prompt1: Explique o que é uma inteligencia artificial; Prompt2: Explique o que é uma inteligencia artifical tendo em vista que preciso explicar isso para um aluno do ensino médio que nunca teve contato com uma IA generativa, faça isso no formato de um relatório.
